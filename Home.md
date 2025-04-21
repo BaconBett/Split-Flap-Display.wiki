@@ -16,16 +16,16 @@ Hopefully i'll do a decent job of explaining how to build one of these, buckle u
 # Table of Contents
 
 1. Introduction
-2. [Supplies](Supplies.md)
-    - [Tools](Supplies.md#tools)
-    - [Electronics](Supplies.md#electronics)
-    - [Hardware](Supplies.md#hardware)
-3. [Design](Design.md)
-    - [Mechanical Design](Design.md#mechanical-design-)
-    - [Electronics](Design.md#electronics)
-    - [Wiring](Design.md#wiring)
-4. [Print Print Print](printprintprint.md) 
-5. [Assembly](Assembly.md)
+2. [Supplies](Supplies)
+    - [Tools](Supplies#tools)
+    - [Electronics](Supplies#electronics)
+    - [Hardware](Supplies#hardware)
+3. [Design](Design)
+    - [Mechanical Design](Design#mechanical-design-)
+    - [Electronics](Design#electronics)
+    - [Wiring](Design#wiring)
+4. [Print Print Print](printprintprint) 
+5. [Assembly](Assembly)
     - Building the Character Drum 
     - Wiring the Modules
     - Upload the Code
