@@ -9,7 +9,7 @@
     - [Mechanical Design](Design#mechanical-design-)
     - [Electronics](Design#electronics)
     - [Wiring](Design#wiring)
-4. [Print Print Print](printprintprint) 
+4. [Print Print Print](Print) 
 5. [Assembly](Assembly)
     - [Building the Character Drum](Assembly#build-the-character-drum) 
     - [Wiring the Modules](Assembly#wire-the-modules)

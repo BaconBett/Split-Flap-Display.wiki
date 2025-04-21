@@ -1,5 +1,3 @@
-# Assembly 
-
 # Build the Character Drum
 
 You can bend the flaps until they fit into the holes on the character drum. 
@@ -22,8 +20,8 @@ Use a small dab of superglue to fix the magnet in position. You can use somethin
 
 ## IMPORTANT NOTE FOR INSTALLING MAGNETS
 
-The hall effect sensors are unipolar, meaning they will only detect the magnet if it is in the correct orientation. 
-You will need to build a module/test for yourself on a breadboard which magnet direction is correct.
+**The hall effect sensors are unipolar, meaning they will only detect the magnet if it is in the correct orientation. 
+You will need to build a module/test for yourself on a breadboard which magnet direction is correct.**
 
 
 
@@ -35,7 +33,7 @@ You will need to build a module/test for yourself on a breadboard which magnet d
 
 - This stops any light from seeping between the enclosure gaps and also allows us to route the motor cable without risk of it being snagged by the led pins.
 
-<img src="img/wiring/remove_leds.webp" width="400" alt="Remove LEDs">
+<img src="img/wiring/remove_LEDs.webp" width="400" alt="Remove LEDs">
 
 2 . Bend Pins
 
@@ -138,26 +136,28 @@ For the firmware you have two options:
 I would recommend trying Jordan's firmware first because it will be more up to date, with more features, but here are
 the instructions for mine anyway:
 
-## 1. Download Code and Setup
+<details>
+<summary>Instructions for my original firmware</summary>
+### 1. Download Code and Setup
 
-- Head to the project github, download the src repo and open with Arduino IDE 2
+- Head to the [project github](https://github.com/ManlyMorgan/Split-Flap-Display), download the src repo and open with Arduino IDE 2
 - You will need to install the following packages and plugins:
     - ESPAsyncWebServer & AsyncTCP - Installed Through IDE
     - LittleFS Plugin (For Uploading Files) Find Here
 
-## 2. Upload Web Server Files to ESP32 Flash
+### 2. Upload Web Server Files to ESP32 Flash
 
 - Press Cntr + Shift + P in the IDE, and select "Upload LittleFS to ...."
 - This will upload the HTML, CSS and JS for the web server onto the flash memory of the esp32
 
-## 3. Configure and Upload Code
+### 3. Configure and Upload Code
 
 - Enter the file "SplitFlapDisplay.cpp"
 - Change the numModules variable to reflect how many characters you have in your display
 - Ensure that the moduleAddresses variable correctly shows your module address, in order
 - Compile and upload the code to the ESP32
 
-## 4. Wifi Setup
+### 4. Wifi Setup
 
 Since the ESP32 does not initially know your wifi credentials, it will host it's own open WiFi network "Split Flap
 Display" which you can connect to to setup the device.
@@ -173,6 +173,35 @@ Display" which you can connect to to setup the device.
     - If successful: the esp32 will connect to your network and stop hosting it's own access point
 
 After setup, the esp32 will remember the last used wifi credentials, so it should connect automatically.
+</details>
+
+Official instructions for the firmware on this repo: 
+
+## Setup Instructions
+
+1. Install dependencies
+    - [PlatformIO Core CLI](https://platformio.org/install/cli)
+    - [Node Version Mananger](https://github.com/nvm-sh/nvm)
+    - [ClangFormat](https://clang.llvm.org/docs/ClangFormat.html) (Only required if contributing code)
+1. [Download](https://github.com/jhoff/Split-Flap-Display/archive/refs/heads/main.zip) or clone this [git repository](https://github.com/jhoff/Split-Flap-Display).
+1. Open a terminal and `cd` to the project root
+1. Install required version of npm for the project - `nvm install`
+1. Install build dependencies - `npm install`
+1. Connect the ESP32 to your computer using a USB cable.
+1. Build everything and upload to the board - `npm run build`
+
+- Automatically formats all source code ( `npm run format` - if needed )
+- Compiles and minifies all frontend assets ( `npm run assets` )
+- Downloads all required arduino / esp32 libraries
+- Compiles and uploads the esp32 firmware ( `npm run pio:firmware` or `pio run -t upload -e <environment>` )
+- Compiles and uploads the littlefs filesystem ( `npm run pio:filesystem` or `pio run -t uploadfs -e <environment>` )
+
+1. Enjoy!
+
+### Using OTA to update the firmware
+
+On the settings page set an OTA password to enable OTA updatable firmware. Use this same password for your `auth` flag in `platformio.ini`, and then use a device environment with `*_ota` appended (ie `esp32_s3_ota`) to upload a new firmware and/or filesystem
+
 
 
 # Final Assembly
