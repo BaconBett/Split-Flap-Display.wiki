@@ -8,7 +8,7 @@ The display is controlled through a web interface which you can access if you ar
 
 Hopefully i'll do a decent job of explaining how to build one of these, buckle up and enjoy.
 
-![Banana for Scale](https://github.com/BaconBett/Split-Flap-Display/blob/main/other/wiki/banana_flap.webp) ![Interface](https://github.com/BaconBett/Split-Flap-Display/blob/main/other/wiki/interface_screenshot.webp)
+![Banana for Scale](img/banana_flap.webp) ![Interface](img/interface_screenshot.webp)
 
 [Example Video (YouTube)](https://youtu.be/vfplkycYkl8)
 
@@ -16,13 +16,16 @@ Hopefully i'll do a decent job of explaining how to build one of these, buckle u
 # Table of Contents
 
 1. Introduction
-2. [Supplies](https://github.com/BaconBett/Split-Flap-Display/wiki/Supplies)
-    - [Tools](https://github.com/BaconBett/Split-Flap-Display/wiki/Supplies#Tools)
-    - [Electronics](https://github.com/BaconBett/Split-Flap-Display/wiki/Supplies#Electronics)
-    - [Hardware](https://github.com/BaconBett/Split-Flap-Display/wiki/Supplies#Hardware)
-3. Mechanical Design 
-4. Print Print Print 
-5. Assembly
+2. [Supplies](Supplies.md)
+    - [Tools](Supplies.md#tools)
+    - [Electronics](Supplies.md#electronics)
+    - [Hardware](Supplies.md#hardware)
+3. [Design](Design.md)
+    - [Mechanical Design](Design.md#mechanical-design-)
+    - [Electronics](Design.md#electronics)
+    - [Wiring](Design.md#wiring)
+4. [Print Print Print](printprintprint.md) 
+5. [Assembly](Assembly.md)
     - Building the Character Drum 
     - Wiring the Modules
     - Upload the Code
