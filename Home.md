@@ -28,7 +28,9 @@ Hopefully i'll do a decent job of explaining how to build one of these, buckle u
 
 ![Banana for Scale](img/banana_flap.webp) ![Interface](img/interface_screenshot.webp)
 
-[Example Video (YouTube)](https://youtu.be/vfplkycYkl8)
+[Example Video:](https://youtu.be/vfplkycYkl8)
+
+[![Example Video (YouTube)](https://img.youtube.com/vi/vfplkycYkl8/0.jpg)](https://www.youtube.com/watch?v=vfplkycYkl8)
 
 
 
