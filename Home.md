@@ -11,10 +11,10 @@
     - [Wiring](Design#wiring)
 4. [Print Print Print](printprintprint) 
 5. [Assembly](Assembly)
-    - Building the Character Drum 
-    - Wiring the Modules
-    - Upload the Code
-    - Final Assembly 
+    - [Building the Character Drum](Assembly#build-the-character-drum) 
+    - [Wiring the Modules](Assembly#wire-the-modules)
+    - [Upload the Code](Assembly#upload-the-code)
+    - [Final Assembly](Assembly#final-assembly) 
 
 # Introduction
 
