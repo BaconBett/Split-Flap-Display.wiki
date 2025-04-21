@@ -13,10 +13,10 @@ You'll need a few bits and bobs for this project, here's the comprehensive list.
 - ESP32 C3 SuperMini (1x Per Display) - [AliExpress](https://www.aliexpress.com/item/1005008289780386.html?spm=a2g0o.order_list.order_list_main.80.3b5a1802OS070k)
 - 5V 28BYJ-48 Stepper Motor (1x Per Character) - [AliExpress](https://www.aliexpress.com/item/1005007079339530.html?spm=a2g0o.order_list.order_list_main.99.3b5a1802OS070k)
 - ULN2003 Stepper Motor Driver Board (1x Per Character) - [AliExpress](https://www.aliexpress.com/item/1005007079339530.html?spm=a2g0o.order_list.order_list_main.99.3b5a1802OS070k)
-- PCF8575 IO Expander Module (1x Per Character) - [AliExpress](https://wwwaliexpress.com/item/1005007987656927.html)
-- 5V 3A USB Type C Power Adaptor (1x Per Display) - [AliExpress](https://www.aliexpress.com/item/1005007197756358.html?spm=a2g0o.order_list.order_list_main.65.3b5a1802OS070k)
-- Circular USB C Panel Mount Power Connector (USB-C with two wires coming out) (1x Per Display) - [AliExpress](https://www.aliexpress.com/item/1005007469691687.html?spm=a2g0o.order_list.order_list_main.85.3b5a1802OS070k)
-- A3144 Unipolar Hall Effect Sensor (1x Per Character) - [AliExpress](https://www.aliexpress.com/item/1005006208104090.html?spm=a2g0o.order_list.order_list_main.60.3b5a1802OS070k)
+- PCF8575 IO Expander Module (1x Per Character) - [AliExpress](https://www.aliexpress.com/item/1005007987656927.html)
+- 5V 3A USB Type C Power Adaptor (1x Per Display) - [AliExpress](https://www.aliexpress.com/item/1005007197756358.html)
+- Circular USB C Panel Mount Power Connector (USB-C with two wires coming out) (1x Per Display) - [AliExpress](https://www.aliexpress.com/item/1005007469691687.html)
+- A3144 Unipolar Hall Effect Sensor (1x Per Character) - [AliExpress](https://www.aliexpress.com/item/1005006208104090.html)
 
 ## Hardware
 - 2.5mm Pitch Prototyping Board - [AliExpress](https://www.aliexpress.com/ssr/300000512/BundleDeals2?spm=a2g0o.productlist.main.6.38feDoVODoVOCh&productIds=1005007635355677:12000041588495051&pha_manifest=ssr&_immersiveMode=true&disableNav=YES&sourceName=SEARCHProduct&utparam-url=scene%3Asearch%7Cquery_from%3A)
