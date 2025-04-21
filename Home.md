@@ -16,7 +16,10 @@ Hopefully i'll do a decent job of explaining how to build one of these, buckle u
 # Table of Contents
 
 1. Introduction
-2. Supplies
+2. [Supplies](https://github.com/BaconBett/Split-Flap-Display/wiki/Supplies)
+    - [Tools](https://github.com/BaconBett/Split-Flap-Display/wiki/Supplies#Tools)
+    - [Electronics](https://github.com/BaconBett/Split-Flap-Display/wiki/Supplies#Electronics)
+    - [Hardware](https://github.com/BaconBett/Split-Flap-Display/wiki/Supplies#Hardware)
 3. Mechanical Design 
 4. Print Print Print 
 5. Assembly
